@@ -24,7 +24,7 @@ Closing the gap between AI prototypes and production-ready systems.
 
 ### AI / ML
 
-LangChain · LangGraph · OpenAI · Claude · RAG Pipelines · Vector Search · Voice AI · AI Voice Agents
+LangChain · LangGraph · OpenAI · Claude · RAG Pipelines · Vector Search · Voice AI · AI Voice Agents. MCP 
 
 ### Data & Infrastructure
 
