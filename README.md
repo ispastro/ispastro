@@ -2,7 +2,7 @@
 
 # Haile Asaye
 
-**Full-Stack & AI Engineer**
+**Full-Stack & Applied AI Engineer**
 
 [Portfolio](https://haileasaye.me) · [LinkedIn](https://linkedin.com/in/haile-asaye21) · [Email](mailto:haileasaye51@gmail.com)
 
